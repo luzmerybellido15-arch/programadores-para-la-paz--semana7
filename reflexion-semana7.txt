@@ -1,0 +1,8 @@
+Respuesta: La posibilidad de que los habitantes de una comunidad reporten y revisen incidencias 
+a través de una herramienta digital fortalece la participación ciudadana y mejora la gestión de los problemas colectivos. 
+En lugar de depender de comunicaciones informales o registros físicos que pueden extraviarse o quedar sin seguimiento,
+la información se almacena en un sistema centralizado que conserva un historial actualizado de cada situación reportada.
+Gracias a este mecanismo, los ciudadanos pueden conocer en cualquier momento el estado de las incidencias registradas, 
+evitando la repetición innecesaria de reportes sobre un mismo problema y promoviendo una mayor transparencia en los procesos de atención. 
+Además, la recopilación organizada de estos datos permite identificar patrones, detectar las necesidades más frecuentes y 
+reconocer las áreas que requieren intervención prioritaria

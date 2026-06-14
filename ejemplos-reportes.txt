@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "Seguridad",
+  "descripcion": "Las ramas de un árbol grande están tapando la cámara de seguridad y el espejo de la esquina principal."
+}
+
+Ejemplo 2:
+{
+  "tipo": "Movilidad",
+  "descripcion": "Hay un bache profundo en la calle central que obliga a las motos a desviarse en contravía para no caer."
+}

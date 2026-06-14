@@ -1,0 +1,18 @@
+Al enviar primero la petición POST a http://localhost:3000/reportes con el JSON del daño en el alumbrado, 
+el servidor crea el objeto, le asigna el "id: 1" automáticamente usando el tamaño del array (reportes.length + 1) 
+y lo guarda dentro de la lista 'let reportes = []'.
+
+Luego, al consultar la ruta GET http://localhost:3000/reportes, el servidor nos devuelve la lista actualizada en formato JSON 
+mostrando el reporte que acabamos de meter:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Esto sucede porque el array 'reportes' funciona como una base de datos temporal en la memoria del servidor. 
+Mientras el servidor siga encendido, cada petición POST irá acumulando elementos en esa lista en orden, 
+y al hacer la petición GET, el servidor simplemente nos muestra todo lo que tiene guardado adentro de esa lista hasta ese momento.
